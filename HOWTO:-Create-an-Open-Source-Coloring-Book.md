@@ -20,7 +20,7 @@ Here is the full coloring book set:
 
 https://www.sparkfun.com/red_hat
 
-SELinux Coloring Book
+SELinux Coloring Book https://github.com/opensourceway/selinux-coloring-book
 
 Container Coloring Book
 https://github.com/fedoradesign/coloringbook-containers
